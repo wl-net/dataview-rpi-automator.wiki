@@ -1,1 +1,16 @@
 # Installing Python 3.4
+
+<pre>
+$ wget https://www.python.org/ftp/python/3.4.1/Python-3.4.1.tgz
+$ tar xvf Python-3.4.1.tgz
+$ cd Python-3.4.1
+$ ./configure --prefix=/opt/python3.4 
+$ make
+$ sudo make install
+$ cd ..
+$ wget https://pypi.python.org/packages/source/p/pip/pip-6.0.8.tar.gz#md5=2332e6f97e75ded3bddde0ced01dbda3
+$ cd pip-6.0.8
+$ /opt/python3.4/bin/python3 setup.py build
+$ sudo  /opt/python3.4/bin/python3 setup.py install --prefix /opt/python3.4/
+$ /opt/python3.4/bin/pip3.4 install aiohttp
+</pre>
