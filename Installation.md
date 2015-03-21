@@ -4,6 +4,11 @@ This install guide assumes you are using the latest version of raspbian. On a Ra
 
 # Installing Python 3.4
 
+First install python3-pip (you will need this later):
+<pre>
+sudo apt-get install python3-pip
+</pre>
+
 <pre>
 $ wget https://www.python.org/ftp/python/3.4.1/Python-3.4.1.tgz
 $ tar xvf Python-3.4.1.tgz
