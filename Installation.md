@@ -1,6 +1,6 @@
 # Overview
 
-This install guide assumes you are using the latest version of raspbian.
+This install guide assumes you are using the latest version of raspbian. On a Raspberry PI 2 this should take  under 30 minutes.
 
 # Installing Python 3.4
 
