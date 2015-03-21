@@ -1,1 +1,1 @@
-Welcome to the dataview-rpi-automator wiki!
+The Raspberry Pi Automator for Dataview provides a JSON-RPC server endpoint capable of performing common operations on the Raspberry Pi.
