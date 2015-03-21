@@ -1,6 +1,6 @@
 # Overview
 
-This install guide assumes you are using the latest version of raspberian
+This install guide assumes you are using the latest version of raspbian.
 
 # Installing Python 3.4
 
