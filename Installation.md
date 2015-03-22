@@ -24,3 +24,9 @@ $ /opt/python3.4/bin/python3 setup.py build
 $ sudo  /opt/python3.4/bin/python3 setup.py install --prefix /opt/python3.4/
 $ /opt/python3.4/bin/pip3.4 install aiohttp
 </pre>
+
+# Setting up Automator
+
+<pre>
+$ git clone https://github.com/wl-net/dataview-rpi-automator.git
+</pre>
